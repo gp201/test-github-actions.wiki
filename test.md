@@ -1,0 +1,2 @@
+
+Right-click on the editor Tab and select **Open Preview** (Windows/Linux: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>, Mac: <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>) or use the **Command Palette** Windows/Linux: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>, Mac: <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> to run the **Markdown: Open Preview to the Side** command (Windows/Linux: <kbd>Ctrl</kbd>+<kbd>K</kbd>+<kbd>V</kbd>, Mac: <kbd>Command</kbd>+<kbd>K</kbd>+<kbd>V</kbd>). 
